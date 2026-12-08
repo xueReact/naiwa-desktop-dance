@@ -1,0 +1,4 @@
+*.log
+frames/
+rec_frames/
+ref.mp4
